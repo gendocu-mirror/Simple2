@@ -4,11 +4,14 @@
 /**
  * @fileoverview
  * @enhanceable
+ * @suppress {missingRequire} reports error on implicit type usages.
  * @suppress {messageConventions} JS Compiler reports an error if a variable or
  *     field starts with 'MSG_' and isn't a translatable message.
  * @public
  */
 // GENERATED CODE -- DO NOT EDIT!
+/* eslint-disable */
+// @ts-nocheck
 
 var jspb = require('google-protobuf');
 var goog = jspb;
@@ -2630,8 +2633,10 @@ proto.google.api.serviceusage.v1beta1.CreateAdminOverrideRequest.deserializeBina
       msg.setForce(value);
       break;
     case 4:
-      var value = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.readPackedEnum());
-      msg.setForceOnlyList(value);
+      var values = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.isDelimited() ? reader.readPackedEnum() : [reader.readEnum()]);
+      for (var i = 0; i < values.length; i++) {
+        msg.addForceOnly(values[i]);
+      }
       break;
     default:
       reader.skipField();
@@ -2903,8 +2908,10 @@ proto.google.api.serviceusage.v1beta1.UpdateAdminOverrideRequest.deserializeBina
       msg.setUpdateMask(value);
       break;
     case 5:
-      var value = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.readPackedEnum());
-      msg.setForceOnlyList(value);
+      var values = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.isDelimited() ? reader.readPackedEnum() : [reader.readEnum()]);
+      for (var i = 0; i < values.length; i++) {
+        msg.addForceOnly(values[i]);
+      }
       break;
     default:
       reader.skipField();
@@ -3209,8 +3216,10 @@ proto.google.api.serviceusage.v1beta1.DeleteAdminOverrideRequest.deserializeBina
       msg.setForce(value);
       break;
     case 3:
-      var value = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.readPackedEnum());
-      msg.setForceOnlyList(value);
+      var values = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.isDelimited() ? reader.readPackedEnum() : [reader.readEnum()]);
+      for (var i = 0; i < values.length; i++) {
+        msg.addForceOnly(values[i]);
+      }
       break;
     default:
       reader.skipField();
@@ -3996,8 +4005,10 @@ proto.google.api.serviceusage.v1beta1.ImportAdminOverridesRequest.deserializeBin
       msg.setForce(value);
       break;
     case 4:
-      var value = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.readPackedEnum());
-      msg.setForceOnlyList(value);
+      var values = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.isDelimited() ? reader.readPackedEnum() : [reader.readEnum()]);
+      for (var i = 0; i < values.length; i++) {
+        msg.addForceOnly(values[i]);
+      }
       break;
     default:
       reader.skipField();
@@ -4524,8 +4535,10 @@ proto.google.api.serviceusage.v1beta1.CreateConsumerOverrideRequest.deserializeB
       msg.setForce(value);
       break;
     case 4:
-      var value = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.readPackedEnum());
-      msg.setForceOnlyList(value);
+      var values = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.isDelimited() ? reader.readPackedEnum() : [reader.readEnum()]);
+      for (var i = 0; i < values.length; i++) {
+        msg.addForceOnly(values[i]);
+      }
       break;
     default:
       reader.skipField();
@@ -4797,8 +4810,10 @@ proto.google.api.serviceusage.v1beta1.UpdateConsumerOverrideRequest.deserializeB
       msg.setUpdateMask(value);
       break;
     case 5:
-      var value = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.readPackedEnum());
-      msg.setForceOnlyList(value);
+      var values = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.isDelimited() ? reader.readPackedEnum() : [reader.readEnum()]);
+      for (var i = 0; i < values.length; i++) {
+        msg.addForceOnly(values[i]);
+      }
       break;
     default:
       reader.skipField();
@@ -5103,8 +5118,10 @@ proto.google.api.serviceusage.v1beta1.DeleteConsumerOverrideRequest.deserializeB
       msg.setForce(value);
       break;
     case 3:
-      var value = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.readPackedEnum());
-      msg.setForceOnlyList(value);
+      var values = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.isDelimited() ? reader.readPackedEnum() : [reader.readEnum()]);
+      for (var i = 0; i < values.length; i++) {
+        msg.addForceOnly(values[i]);
+      }
       break;
     default:
       reader.skipField();
@@ -5890,8 +5907,10 @@ proto.google.api.serviceusage.v1beta1.ImportConsumerOverridesRequest.deserialize
       msg.setForce(value);
       break;
     case 4:
-      var value = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.readPackedEnum());
-      msg.setForceOnlyList(value);
+      var values = /** @type {!Array<!proto.google.api.serviceusage.v1beta1.QuotaSafetyCheck>} */ (reader.isDelimited() ? reader.readPackedEnum() : [reader.readEnum()]);
+      for (var i = 0; i < values.length; i++) {
+        msg.addForceOnly(values[i]);
+      }
       break;
     default:
       reader.skipField();

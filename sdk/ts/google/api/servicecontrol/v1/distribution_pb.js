@@ -4,11 +4,14 @@
 /**
  * @fileoverview
  * @enhanceable
+ * @suppress {missingRequire} reports error on implicit type usages.
  * @suppress {messageConventions} JS Compiler reports an error if a variable or
  *     field starts with 'MSG_' and isn't a translatable message.
  * @public
  */
 // GENERATED CODE -- DO NOT EDIT!
+/* eslint-disable */
+// @ts-nocheck
 
 var jspb = require('google-protobuf');
 var goog = jspb;
@@ -239,8 +242,10 @@ proto.google.api.servicecontrol.v1.Distribution.deserializeBinaryFromReader = fu
       msg.setSumOfSquaredDeviation(value);
       break;
     case 6:
-      var value = /** @type {!Array<number>} */ (reader.readPackedInt64());
-      msg.setBucketCountsList(value);
+      var values = /** @type {!Array<number>} */ (reader.isDelimited() ? reader.readPackedInt64() : [reader.readInt64()]);
+      for (var i = 0; i < values.length; i++) {
+        msg.addBucketCounts(values[i]);
+      }
       break;
     case 7:
       var value = new proto.google.api.servicecontrol.v1.Distribution.LinearBuckets;
@@ -825,8 +830,10 @@ proto.google.api.servicecontrol.v1.Distribution.ExplicitBuckets.deserializeBinar
     var field = reader.getFieldNumber();
     switch (field) {
     case 1:
-      var value = /** @type {!Array<number>} */ (reader.readPackedDouble());
-      msg.setBoundsList(value);
+      var values = /** @type {!Array<number>} */ (reader.isDelimited() ? reader.readPackedDouble() : [reader.readDouble()]);
+      for (var i = 0; i < values.length; i++) {
+        msg.addBounds(values[i]);
+      }
       break;
     default:
       reader.skipField();
